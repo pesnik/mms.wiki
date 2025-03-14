@@ -94,3 +94,15 @@ During delivery, potential issues might include:
 
 #### Conclusion
 As a vendor, I would approach the MMS project with a structured lifecycle from planning to maintenance, requiring a team of 8 specialists covering project management, development, database, DevOps, and QA roles. The estimated timeline of 28 weeks ensures thorough design, development, testing, and deployment, with ongoing support for long-term success. Monitoring new developments and ensuring updates to frameworks and libraries will keep the project aligned with best practices as of March 14, 2025.
+
+#### Key Citations
+- [Jira Software for Project Management](https://www.atlassian.com/software/jira)
+- [Lucidchart for Diagramming](https://www.lucidchart.com/)
+- [Figma for UI Design](https://www.figma.com/)
+- [Jest Testing Framework](https://jestjs.io/)
+- [Selenium for End-to-End Testing](https://www.selenium.dev/)
+- [JMeter for Performance Testing](https://jmeter.apache.org/)
+- [OWASP ZAP for Security Testing](https://www.zap.org.uk/)
+- [Prometheus for Monitoring](https://prometheus.io/)
+- [Grafana for Visualization](https://grafana.com/)
+- [Zendesk for Support Ticketing](https://www.zendesk.com/)
